@@ -1,1 +1,1 @@
-# Qu-n-l-i-m-sinh-vi-n-
+# Quan ly diem sinh vien
